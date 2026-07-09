@@ -1,0 +1,45 @@
+{
+  "name": "reposition",
+  "description": "REPOSITION — free Claude Code plugins for AI-assisted development and demand discovery",
+  "owner": {
+    "name": "Merryl DMello"
+  },
+  "plugins": [
+    {
+      "name": "reposition-scout",
+      "description": "REPOSITION Scout, the demand-signal scanner: scan Reddit for validated business pain, score it, and publish a shareable report",
+      "version": "0.1.0",
+      "source": "./reposition-scout",
+      "author": {
+        "name": "Merryl DMello"
+      }
+    },
+    {
+      "name": "reposition-assess",
+      "description": "REPOSITION AI Readiness Assessment — scan your project and measure AI integration across 4 domains",
+      "version": "0.1.0",
+      "source": "./reposition-assess",
+      "author": {
+        "name": "Merryl DMello"
+      }
+    },
+    {
+      "name": "reposition-onboard",
+      "description": "REPOSITION Onboarding Accelerator — learn any codebase and ship your first contribution on day 1",
+      "version": "0.1.0",
+      "source": "./reposition-onboard",
+      "author": {
+        "name": "Merryl DMello"
+      }
+    },
+    {
+      "name": "reposition-equip",
+      "description": "REPOSITION Equip — deliver a complete AI-assisted development toolkit configured for your stack",
+      "version": "0.1.0",
+      "source": "./reposition-equip",
+      "author": {
+        "name": "Merryl DMello"
+      }
+    }
+  ]
+}
